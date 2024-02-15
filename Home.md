@@ -15,7 +15,7 @@ Use the code below to install the package from PyPI:
 ## Overview
 A collection of different autonomous robot path planning algorithm, originally thought to be used on soccer robotics.
 
-* General Use Classes
+* [General Use Classes](https://github.com/project-neon/NeonPathPlanning/wiki/General-Use-Class)
 
 Current implemented path planners:
 * Uni-Vector Field
