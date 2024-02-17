@@ -18,9 +18,9 @@ A collection of different autonomous robot path planning algorithm, originally t
 * [General Use Classes](https://github.com/project-neon/NeonPathPlanning/wiki/General-Use-Class)
 
 Current implemented path planners:
-* Uni-Vector Field
-* Limit Cycle
-* Potential Fields
+* [Uni-Vector Field](https://github.com/project-neon/NeonPathPlanning/wiki/Uni%E2%80%90Vector-Field)
+* [Limit Cycle](https://github.com/project-neon/NeonPathPlanning/wiki/Limit-Cycle)
+* [Potential Fields](https://github.com/project-neon/NeonPathPlanning/wiki/Potential-Fields)
 
 ## Colaboration Guide
 In order to colaborate with this repository, clone this repository:
