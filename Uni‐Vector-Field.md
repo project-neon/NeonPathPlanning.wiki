@@ -55,3 +55,14 @@ Parameters
 >         Either guide point x and y coordinates or the desired target hitting angle
 >     guide_type : {'p', 'a'}
 >         Type of guide given position or angle
+
+### NeonPathPlanning.UnivectorField.compute(p):
+Calculate the desired angle for the given position
+
+Parameters
+>     p : Point
+>         The position for which the angle will be calculated, any object with x and y parameters works
+
+Returns
+>     angle : float
+>         The angle of the vector in the field at the given position
